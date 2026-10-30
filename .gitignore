@@ -1,0 +1,17 @@
+# Build artifacts
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Visual Studio / IDE
+.vs/
+*.user
+*.suo
+*.cache
+*.sln.docstates
+
+# Local settings
+settings.ini
+settings.json
