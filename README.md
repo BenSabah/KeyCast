@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="Assets/logo.png" alt="KeyCast logo" />
-</p>
+<div align="center">
+
+![KeyCast logo](Assets/logo.png)
+
+</div>
 
 <h1 align="center">KeyCast</h1>
 
